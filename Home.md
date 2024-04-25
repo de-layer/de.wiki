@@ -4,4 +4,4 @@ The De Layer protocol is a decentralized, peer-to-peer network that provides a s
 
 For more information about the network itself, please refer to the [Docs](https://docs.delayer.network).
 
-To install and use the De Layer node, please refer to the Installation Guide.
+To install and use the De Layer node, please refer to the [Installation Guide](https://github.com/de-layer/de/wiki/Installation-Guide).
